@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clone do YouTube - Vídeo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header style="padding: 10px; border-bottom: 1px solid #ffffff; display: flex; align-items: center; justify-content: space-between; background-color: #fff;">
+        <div style="display: flex; align-items: center; gap: 16px;">
+            <img src="menu.png" alt="Menu" style="height: 20px;">
+            <img src="yt_logo_rgb_light.png" alt="Logotipo do YouTube" style="width: 100px; height: 20px;">
+        </div>
+        <form style="display: flex; align-items: center;">
+            <input type="text" name="query" placeholder="Pesquisar" style="padding: 8px; border: 1px solid #ccc; border-radius: 4px 0 0 4px; width: 400px;">
+            <button type="submit" style="display: flex; align-items: center; justify-content: center; padding: 8px 12px; border: 1px solid #ccc; border-left: none; border-radius: 0 4px 4px 0; background-color: #f8f8f8;">
+                <img src="search.png" height="16" width="16" alt="Ícone de Pesquisa">
+            </button>
+        </form>
+        <div>
+            <img src="right.png" alt="Ícone de Perfil" style="height: 30px;">
+        </div>
+    </header>
+
+    <main style="padding: 20px; max-width: 1200px; margin: 0 auto; display: flex; gap: 20px;">
+        <div style="flex: 2;">
+            <div class="video-container">
+                <iframe height="500" width="750" style="padding:7px; border-radius: 15px; margin-bottom: 20px;"
+                    src="https://www.youtube.com/embed/WHqbqzqeskw?si=PCI8lWLSq61ZY8K_" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div></div>
+               
+            <div class="video-details" style="padding: 0 7px;">
+                <H1 class="video-title">Título do Vídeo: Acelerando Projetos de Sucesso</h1>
+                    <br><br>
+                    <img src="Video Actions.png" alt="Ícone de Curtir" style="width: 90%;" margin-left: 3px; margin-top: 20px;">
+                    <br><br>
+                    <h5>
+                        28.418 visualizações  Transmitido ao vivo em 23 ago. de 2022
+                    </h2>
+                    
+                <p class="video-description">
+                    Esta é a descrição detalhada do vídeo. Nela, o Professor Antonio Cesar Amaru Maximiano 
+                    apresenta técnicas e estratégias essenciais para gerenciar riscos e otimizar o fluxo de trabalho.
+                    Conheça os segredos do Kanban e da Gestão Híbrida. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                </p>
+                </div>
+            </div>
+        </div>
+        
+        <div style="flex: 1; min-width: 300px;">
+            <img src="Sidebar.png" alt="Sidebar de vídeos sugeridos" style="width: 100%; border-radius: 15px; margin-top: 7px;">
+        </div>
+    </main>
+
+    <style>
+        body {
+            text-align: left;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9; /* Um fundo claro para simular o YouTube */
+            color: #333;
+        }
+        /* Estilos para o título do vídeo */
+        .video-title {
+            text-align: left;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9; /* Um fundo claro para simular o YouTube */
+            color: #333;
+            margin-inline-start: 1px;
+            font-size: 24px;
+            font-weight: 700; /* Bold */
+            line-height: 1.0;
+            color: #030303;
+        }
+        /* Estilos para a descrição do vídeo */
+        .video-description {
+            font-size: 11px;
+            line-height: 1.
+            text-align: left;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9; /* Um fundo claro para simular o YouTube */
+            color: #333;
+        }
+    </style>
+</body>
+</html>
