@@ -2,6 +2,8 @@
 
 Este projeto é um **clone da primeira página do YouTube** feito com **HTML e CSS inline**. O objetivo é recriar a interface básica da plataforma, incluindo o header, barra de pesquisa e uma grade de vídeos, de forma responsiva e visualmente semelhante ao YouTube.
 
+![Demonstração da página](https://github.com/eumatoliveira/Youtube-Exercicio-CSS/raw/main/screenshot.png)
+
 ---
 
 ## 🖥️ Funcionalidades
@@ -17,7 +19,6 @@ Este projeto é um **clone da primeira página do YouTube** feito com **HTML e C
   - Número de visualizações
   - Tempo desde a publicação
 - **Responsividade básica** utilizando `flexbox` e `flex-wrap`.
-
 
 > Nota: Todos os arquivos de imagens devem estar na mesma pasta que o `index.html`.
 
@@ -36,18 +37,24 @@ Este projeto é um **clone da primeira página do YouTube** feito com **HTML e C
 1. Clone o repositório:
    ```bash
    git clone https://github.com/seu-usuario/youtube-clone.git
-
 Navegue até a pasta do projeto:
 
+bash
+Copiar código
 cd youtube-clone
-
-
 Abra o index.html no seu navegador:
 
+bash
+Copiar código
 open index.html
-
-
 ou simplesmente dê duplo clique no arquivo.
 
 📸 Demonstração
+A imagem acima mostra a interface do clone funcionando corretamente.
 
+css
+Copiar código
+
+✅ Agora a imagem vai aparecer corretamente no GitHub e o README está organizado.  
+
+Se quiser, posso **montar o README completo pronto para enviar ao seu repositório atual**, incl
