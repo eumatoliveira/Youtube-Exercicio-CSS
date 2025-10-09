@@ -48,13 +48,3 @@ bash
 Copiar código
 open index.html
 ou simplesmente dê duplo clique no arquivo.
-
-📸 Demonstração
-A imagem acima mostra a interface do clone funcionando corretamente.
-
-css
-Copiar código
-
-✅ Agora a imagem vai aparecer corretamente no GitHub e o README está organizado.  
-
-Se quiser, posso **montar o README completo pronto para enviar ao seu repositório atual**, incl
