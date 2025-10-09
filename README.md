@@ -2,7 +2,7 @@
 
 Este projeto é um **clone da primeira página do YouTube** feito com **HTML e CSS inline**. O objetivo é recriar a interface básica da plataforma, incluindo o header, barra de pesquisa e uma grade de vídeos, de forma responsiva e visualmente semelhante ao YouTube.
 
-![Demonstração da página]([https://github.com/eumatoliveira/Youtube-Exercicio-CSS/raw/main/screenshot.png](https://github.com/eumatoliveira/Youtube-Exercicio-CSS/blob/main/image.png))
+![Demonstração da página](https://github.com/eumatoliveira/Youtube-Exercicio-CSS/raw/main/image.png)
 
 ---
 
