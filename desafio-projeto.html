@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube First Page Clone</title>
+</head>
+<body>
+    <!-- O header deve estar dentro do body -->
+    <header style="display: flex; justify-content: space-between; align-items: center; padding: 8px 24px; border-bottom: 1px solid #ddd;">
+        
+        <!-- Grupo de ícones à esquerda -->
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <img src="Menu.png" alt="Menu Icon" style="height: 24px;">
+            <img src="yt_logo_rgb_light.png" alt="YouTube Logo" style="height: 20px;">
+        </div>
+
+        <!-- Grupo de busca central -->
+        <form style="display: flex; align-items: center; flex-grow: 1; max-width: 600px; margin: 0 40px;">
+            <input type="text" placeholder="Search" style="width: 100%; padding: 11.2px 12px; border: 1px solid #ccc; border-radius: 40px 0 0 40px;">
+            <button type="submit" style="padding: 8px 20px; border: 1px solid #ccc; border-left: none; background-color: #f8f8f8; border-radius: 0 40px 40px 0; cursor: pointer;">
+                <img src="search.png" alt="Search Icon" style="height: 20px;">
+            </button>
+        </form>
+
+        <!-- Ícone de perfil à direita -->
+        <div>
+            <img src="right.png" alt="Right Icon" style="height: 32px; border-radius: 50%;">
+        </div>
+    </header>
+
+    <!-- Área principal para o conteúdo -->
+    <main style="padding: 24px; background-color: #f9f9f9; font-family: sans-serif;">
+        <!-- Grade de vídeos -->
+        <div class="video-grid" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+            
+            <!-- Vídeo 1 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+
+                <!-- Miniatura do vídeo -->
+                <img src="image 16-2.png" alt="Thumbnail do vídeo Aprenda HTML e CSS do Zero!" style="width: 100%; height: 180px; object-fit: cover;">
+                <!-- Detalhes do vídeo -->
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Aprenda HTML e CSS do Zero!</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Nome do Canal<br>
+                            1M visualizações • há 1 semana
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 2 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+
+                <img src="image 16-5.png" alt="Thumbnail do vídeo Dicas de Carreira em Tecnologia" style="width: 100%; height: 180px; object-fit: cover;">
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Dicas de Carreira em Tecnologia</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Canal de Tech<br>
+                            302 mil visualizações • há 2 dias
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 3 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+
+                <img src="image 16.png" alt="Thumbnail do vídeo Como Fazer um Clone do YouTube" style="width: 100%; height: 180px; object-fit: cover;">
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Como Fazer um Clone do YouTube</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Dev em Foco<br>
+                            55 mil visualizações • há 5 dias
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 4 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+
+                <img src="image 16-6.png" alt="Thumbnail do vídeo Review do Novo Smartphone XYZ" style="width: 100%; height: 180px; object-fit: cover;">
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Review do Novo Smartphone XYZ</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Canal de Reviews<br>
+                            890 mil visualizações • há 3 semanas
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 5 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+
+                <img src="image 16-1.png" alt="Thumbnail do vídeo Curso Completo de JavaScript" style="width: 100%; height: 180px; object-fit: cover;">
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Curso Completo de JavaScript</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Programador BR<br>
+                            2.1M visualizações • há 1 mês
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 6 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+                <img src="image 16-4.png" alt="Thumbnail do vídeo Melhores Músicas para Programar" style="width: 100%; height: 180px; object-fit: cover;">
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Melhores Músicas para Programar</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Lo-fi Beats<br>
+                            10M visualizações • há 6 meses
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 7 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+
+                <img src="image 16-3.png" alt="Thumbnail do vídeo Unboxing do Novo Console" style="width: 100%; height: 180px; object-fit: cover;">
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Unboxing do Novo Console</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Gamer Zone<br>
+                            750 mil visualizações • há 1 dia
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 8 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+                
+                <img src="image 16-1.png" alt="Thumbnail do vídeo Como se Manter Produtivo" style="width: 100%; height: 180px; object-fit: cover;">
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Como se Manter Produtivo</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Foco Total<br>
+                            120 mil visualizações • há 4 dias
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 9 -->
+            <div class="video-card" style="width: 320px; background-color: white; cursor: pointer; border-radius: 8px; overflow: hidden;">
+                <img src="image 16.png" alt="Thumbnail do vídeo Receita de Bolo de Chocolate" style="width: 100%; height: 180px; object-fit: cover;">
+                <div class="video-details" style="display: flex; padding: 12px; gap: 12px;">
+                    <img src="right.png" alt="Channel Icon" style="width: 36px; height: 36px; border-radius: 50%;">
+                    <div>
+                        <h3 style="margin: 0 0 4px 0; font-size: 16px;">Receita de Bolo de Chocolate</h3>
+                        <p style="margin: 0; font-size: 14px; color: #606060; font-family: sans-serif;">
+                            Cozinha Fácil<br>
+                            4.5M visualizações • há 1 ano
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Adicione mais vídeos aqui se desejar -->
+
+        </div>
+    </main>
+</body>
+</html>
